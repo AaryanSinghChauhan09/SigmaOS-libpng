@@ -3,7 +3,7 @@ name = "libpng"
 version = "0.1.0"
 edition = "2021"
 description = "SigmaOS SigmaOS-libpng component - Graphics, audio, and storage"
-license = "MIT"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-libpng"
 
 [dependencies]
