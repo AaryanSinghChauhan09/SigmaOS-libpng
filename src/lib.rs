@@ -31,13 +31,13 @@ impl ColorType {
 /// PNG chunk types.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum ChunkType {
-    IHDR,  // Image header
-    PLTE,  // Palette
-    IDAT,  // Image data
-    IEND,  // Image end
-    TExt,  // Text
-    ZTxt,  // Compressed text
-    ITxt,  // International text
+    IHDR, // Image header
+    PLTE, // Palette
+    IDAT, // Image data
+    IEND, // Image end
+    TExt, // Text
+    ZTxt, // Compressed text
+    ITxt, // International text
     Other,
 }
 
@@ -202,7 +202,10 @@ mod tests {
         let mut mgr = LibpngManager::new("libpng");
         let img = make_image("img1", 100, 100);
         mgr.add_image(img.clone()).unwrap();
-        assert_eq!(mgr.add_image(img), Err(LibpngError::Duplicate("img1".to_string())));
+        assert_eq!(
+            mgr.add_image(img),
+            Err(LibpngError::Duplicate("img1".to_string()))
+        );
     }
 
     #[test]
@@ -221,7 +224,10 @@ mod tests {
         mgr.add_image(img).unwrap();
         assert!(mgr.remove_image("img1").is_ok());
         assert_eq!(mgr.count(), 0);
-        assert_eq!(mgr.remove_image("none"), Err(LibpngError::NotFound("none".to_string())));
+        assert_eq!(
+            mgr.remove_image("none"),
+            Err(LibpngError::NotFound("none".to_string()))
+        );
     }
 
     #[test]
