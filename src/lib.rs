@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-libpng: libpng PNG image format model.
 //!
 //! Models PNG images, chunks, color types, compression,

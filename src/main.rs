@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-libpng CLI — inspect a PNG file.
 //!
 //! Parses the PNG signature and chunk structure of a real file, extracts
