@@ -65,7 +65,11 @@ fn parse_png(path: &Path, data: &[u8]) -> Result<PngImage, String> {
             }
             let d = &chunk_data;
             image = Some(PngImage {
-                id: path.file_name().unwrap_or_default().to_string_lossy().into_owned(),
+                id: path
+                    .file_name()
+                    .unwrap_or_default()
+                    .to_string_lossy()
+                    .into_owned(),
                 width: be_u32(&d[0..4]),
                 height: be_u32(&d[4..8]),
                 bit_depth: d[8],
@@ -93,12 +97,10 @@ fn parse_png(path: &Path, data: &[u8]) -> Result<PngImage, String> {
 }
 
 fn main() {
-    let path = env::args()
-        .nth(1)
-        .unwrap_or_else(|| {
-            eprintln!("usage: sigmaos-libpng <file.png>");
-            std::process::exit(2);
-        });
+    let path = env::args().nth(1).unwrap_or_else(|| {
+        eprintln!("usage: sigmaos-libpng <file.png>");
+        std::process::exit(2);
+    });
     let path = Path::new(&path);
     let data = match fs::read(path) {
         Ok(d) => d,
