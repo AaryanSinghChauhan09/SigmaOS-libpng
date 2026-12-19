@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libpng-maintenance
-description: Maintain SigmaOS-libpng (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-libpng (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-libpng Maintenance & Parity Skill
