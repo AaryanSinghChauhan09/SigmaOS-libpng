@@ -1,6 +1,6 @@
 # SigmaOS-libpng
 
-No GitHub description is set; component scope remains unclassified.
+libpng PNG image format model.
 
 - **Category:** System Libraries
 - **Engine:** system_library
