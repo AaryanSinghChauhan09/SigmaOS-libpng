@@ -7,7 +7,7 @@ description = "Models PNG images, chunks, color types, compression, filtering, a
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["libpng", "sigmaos-libpng"]
 depends_on = []
 
 [maturity]
