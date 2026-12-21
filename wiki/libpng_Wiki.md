@@ -1,6 +1,6 @@
 # SigmaOS-libpng Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Models PNG images, chunks, color types, compression, filtering, and metadata handling
 
 ## Component contract
 

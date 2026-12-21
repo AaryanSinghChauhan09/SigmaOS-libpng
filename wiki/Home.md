@@ -1,10 +1,10 @@
 # SigmaOS-libpng
 
-No GitHub description is set; component scope remains unclassified
+Models PNG images, chunks, color types, compression, filtering, and metadata handling
 
 ## Overview
 
-`SigmaOS-libpng` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-libpng` — Models PNG images, chunks, color types, compression, filtering, and metadata handling. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
