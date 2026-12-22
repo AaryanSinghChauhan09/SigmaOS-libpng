@@ -2,7 +2,7 @@
 name = "libpng"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS SigmaOS-libpng component - Graphics, audio, and storage"
+description = "Models PNG images, chunks, color types, compression, filtering, and metadata handling"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-libpng"
 
