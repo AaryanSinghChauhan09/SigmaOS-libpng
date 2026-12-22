@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Models PNG images, chunks, color types, compression, filtering, and metadata handling.
+- **Description:** Models PNG images, chunks, color types, compression, filtering, and metadata handling
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-libpng` · Version `0.1.0` · Kind `system_library` · Category `System Libraries`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
