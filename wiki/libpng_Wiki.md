@@ -4,7 +4,7 @@ Models PNG images, chunks, color types, compression, filtering, and metadata han
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `libpng`, `sigmaos-libpng`
 - **Maturity:** Implemented
 - **Language:** rust
 
