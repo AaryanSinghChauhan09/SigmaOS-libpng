@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Models PNG images, chunks, color types, compression, filtering, and metadata handling"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
